@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WorldTechLevel.Name>технологічний рівень світу</WorldTechLevel.Name>
+  <WorldTechLevel.TechLevel>технологічний рівень</WorldTechLevel.TechLevel>
+  <WorldTechLevel.WorldTechLevel>технологічний рівень світу</WorldTechLevel.WorldTechLevel>
+  <WorldTechLevel.Unrestricted>без обмежень</WorldTechLevel.Unrestricted>
+  <WorldTechLevel.NotSet>не задано</WorldTechLevel.NotSet>
+  <WorldTechLevel.ChangeTechLevel>змінити технологічний рівень</WorldTechLevel.ChangeTechLevel>
+  <WorldTechLevel.Faction.CurrentTechLevel>поточний технологічний рівень</WorldTechLevel.Faction.CurrentTechLevel>
+  <WorldTechLevel.Faction.OriginalTechLevel>початковий технологічний рівень</WorldTechLevel.Faction.OriginalTechLevel>
+  <WorldTechLevel.Settings.Tab.Filters>Фільтри</WorldTechLevel.Settings.Tab.Filters>
+  <WorldTechLevel.Settings.Tab.Overrides>Винятки</WorldTechLevel.Settings.Tab.Overrides>
+  <WorldTechLevel.Settings.Tab.Misc>Різне</WorldTechLevel.Settings.Tab.Misc>
+  <WorldTechLevel.Settings.Filter_Factions>Фракції</WorldTechLevel.Settings.Filter_Factions>
+  <WorldTechLevel.Settings.Filter_Research>Дослідження</WorldTechLevel.Settings.Filter_Research>
+  <WorldTechLevel.Settings.Filter_Items>Предмети</WorldTechLevel.Settings.Filter_Items>
+  <WorldTechLevel.Settings.Filter_Quests>Завдання</WorldTechLevel.Settings.Filter_Quests>
+  <WorldTechLevel.Settings.Filter_Incidents>Події</WorldTechLevel.Settings.Filter_Incidents>
+  <WorldTechLevel.Settings.Filter_PawnKinds>Істоти</WorldTechLevel.Settings.Filter_PawnKinds>
+  <WorldTechLevel.Settings.Filter_Apparel>Одяг</WorldTechLevel.Settings.Filter_Apparel>
+  <WorldTechLevel.Settings.Filter_Weapons>Зброя</WorldTechLevel.Settings.Filter_Weapons>
+  <WorldTechLevel.Settings.Filter_Possessions>Особисті речі</WorldTechLevel.Settings.Filter_Possessions>
+  <WorldTechLevel.Settings.Filter_Prosthetics>Протези</WorldTechLevel.Settings.Filter_Prosthetics>
+  <WorldTechLevel.Settings.Filter_Backstories>Передісторії</WorldTechLevel.Settings.Filter_Backstories>
+  <WorldTechLevel.Settings.Filter_Traits>Риси</WorldTechLevel.Settings.Filter_Traits>
+  <WorldTechLevel.Settings.Filter_Diseases>Хвороби</WorldTechLevel.Settings.Filter_Diseases>
+  <WorldTechLevel.Settings.Filter_Addictions>Залежності</WorldTechLevel.Settings.Filter_Addictions>
+  <WorldTechLevel.Settings.Filter_DamageTypes>Типи шкоди</WorldTechLevel.Settings.Filter_DamageTypes>
+  <WorldTechLevel.Settings.Filter_Ideoligions>Ідеології</WorldTechLevel.Settings.Filter_Ideoligions>
+  <WorldTechLevel.Settings.Filter_Xenotypes>Ксенотипи</WorldTechLevel.Settings.Filter_Xenotypes>
+  <WorldTechLevel.Settings.Filter_BuildingMaterials>Будівельні матеріали</WorldTechLevel.Settings.Filter_BuildingMaterials>
+  <WorldTechLevel.Settings.Filter_MineableResources>Корисні копалини</WorldTechLevel.Settings.Filter_MineableResources>
+  <WorldTechLevel.Settings.Filter_GenSteps>Стародавні уламки</WorldTechLevel.Settings.Filter_GenSteps>
+  <WorldTechLevel.Settings.Filter_WorldGenSteps>Стародавні об'єкти й дороги</WorldTechLevel.Settings.Filter_WorldGenSteps>
+  <WorldTechLevel.Settings.Filter_UserInterface>Інтерфейс</WorldTechLevel.Settings.Filter_UserInterface>
+  <WorldTechLevel.Settings.Filter_Factions.Hint>Фільтрує фракції за технологічним рівнем, заданим автором. Діє й на тимчасові фракції завдань.</WorldTechLevel.Settings.Filter_Factions.Hint>
+  <WorldTechLevel.Settings.Filter_Research.Hint>Фільтрує доступні гравцеві дослідження та відповідні техвідбитки.</WorldTechLevel.Settings.Filter_Research.Hint>
+  <WorldTechLevel.Settings.Filter_Items.Hint>Фільтрує нагороди завдань, товари торговців та інші випадкові джерела предметів.</WorldTechLevel.Settings.Filter_Items.Hint>
+  <WorldTechLevel.Settings.Filter_Quests.Hint>Прибирає завдання та їхні частини з вмістом, вищим за технологічний рівень світу. Лише завдання ванілі й DLC, завдання модів не фільтруються. Загальну кількість завдань не зменшує.</WorldTechLevel.Settings.Filter_Quests.Hint>
+  <WorldTechLevel.Settings.Filter_Incidents.Hint>Прибирає події оповідача з вмістом, вищим за технологічний рівень світу, як-от скупчення механоїдів чи токсичні опади в середньовіччі. Лише події ванілі й DLC, події модів не фільтруються.</WorldTechLevel.Settings.Filter_Incidents.Hint>
+  <WorldTechLevel.Settings.Filter_PawnKinds.Hint>Замінює істот, вищих за технологічний рівень світу, найближчими підхожими. Наприклад, щоб місця завдань і відвідувачі мали доречних істот. Лише ваніла й DLC; моди — тільки якщо це передбачив їхній автор.</WorldTechLevel.Settings.Filter_PawnKinds.Hint>
+  <WorldTechLevel.Settings.Filter_Apparel.Hint>Перевіряє одяг щойно створеної істоти. Річ, вища за технологічний рівень світу, замінюється відповідником нижчого рівня, напр. бронежилет -&gt; латний обладунок.\n\nСтосується лише істот з таким одягом, більше нічого не чіпає.</WorldTechLevel.Settings.Filter_Apparel.Hint>
+  <WorldTechLevel.Settings.Filter_Weapons.Hint>Перевіряє зброю щойно створеної істоти. Зброя, вища за технологічний рівень світу, замінюється відповідником того ж класу, напр. штурмова гвинтівка -&gt; рекурсивний лук.\n\nСтосується лише істот з такою зброєю, більше нічого не чіпає.</WorldTechLevel.Settings.Filter_Weapons.Hint>
+  <WorldTechLevel.Settings.Filter_Possessions.Hint>Фільтрує початкові речі в інвентарі колоністів і ворогів: їжу, ліки, препарати.</WorldTechLevel.Settings.Filter_Possessions.Hint>
+  <WorldTechLevel.Settings.Filter_Prosthetics.Hint>Фільтрує штучні частини тіла й протези, з якими з'являються колоністи й вороги.</WorldTechLevel.Settings.Filter_Prosthetics.Hint>
+  <WorldTechLevel.Settings.Filter_Backstories.Hint>Фільтрує передісторії за ймовірним технологічним рівнем. Класифікація за ключовими словами не ідеальна. Якщо щось прослизнуло, повідомте в розділі багів на сторінці мода в Steam.</WorldTechLevel.Settings.Filter_Backstories.Hint>
+  <WorldTechLevel.Settings.Filter_Traits.Hint>Не дає істотам з'являтися з рисами, що суперечать технологічному рівню, як-от трансгуманіст у середньовіччі.</WorldTechLevel.Settings.Filter_Traits.Hint>
+  <WorldTechLevel.Settings.Filter_Diseases.Hint>Прибирає технологічні хвороби, як-от сенсорні механіти, якщо рівень світу нижчий за ультра.</WorldTechLevel.Settings.Filter_Diseases.Hint>
+  <WorldTechLevel.Settings.Filter_Addictions.Hint>Не дає істотам з'являтися із залежністю від препаратів, недоступних на цьому технологічному рівні.</WorldTechLevel.Settings.Filter_Addictions.Hint>
+  <WorldTechLevel.Settings.Filter_DamageTypes.Hint>Якщо рівень світу нижчий за індустріальний, істоти не з'являтимуться з вогнепальними ранами чи шрамами.</WorldTechLevel.Settings.Filter_DamageTypes.Hint>
+  <WorldTechLevel.Settings.Filter_Ideoligions.Hint>Фільтрує меми та приписи ідеологій — і випадкових фракцій, і в редакторі гравця.</WorldTechLevel.Settings.Filter_Ideoligions.Hint>
+  <WorldTechLevel.Settings.Filter_Xenotypes.Hint>Фільтрує варіанти випадкового ксенотипу. Не діє на істот із заданим ксенотипом, напр. у деяких завданнях.</WorldTechLevel.Settings.Filter_Xenotypes.Hint>
+  <WorldTechLevel.Settings.Filter_BuildingMaterials.Hint>Фільтрує матеріали руїн та інших споруд. Лише під час створення мапи.</WorldTechLevel.Settings.Filter_BuildingMaterials.Hint>
+  <WorldTechLevel.Settings.Filter_MineableResources.Hint>Фільтрує руди на мапі. Напр., спресовані компоненти не з'являться, якщо рівень нижчий за індустріальний. Діє й на метеорити.</WorldTechLevel.Settings.Filter_MineableResources.Hint>
+  <WorldTechLevel.Settings.Filter_GenSteps.Hint>Прибирає з мапи стародавні споруди й мотлох: покинутий транспорт, частини механоїдів тощо.</WorldTechLevel.Settings.Filter_GenSteps.Hint>
+  <WorldTechLevel.Settings.Filter_WorldGenSteps.Hint>Прибирає зі світу асфальтові дороги й старі промислові об'єкти, якщо рівень нижчий за індустріальний.</WorldTechLevel.Settings.Filter_WorldGenSteps.Hint>
+  <WorldTechLevel.Settings.Filter_UserInterface.Hint>Фільтрує предмети в налаштуваннях складів та інтерфейсі. Подекуди вони показуються як «(невідкрите)» або в категорії «Невідкрите».</WorldTechLevel.Settings.Filter_UserInterface.Hint>
+  <WorldTechLevel.Settings.DefListing.TerrainDef>підлоги</WorldTechLevel.Settings.DefListing.TerrainDef>
+  <WorldTechLevel.Settings.DefListing.ResearchProjectDef>дослідження</WorldTechLevel.Settings.DefListing.ResearchProjectDef>
+  <WorldTechLevel.Settings.DefListing.IdeoPresetDef>пресети ідеологій</WorldTechLevel.Settings.DefListing.IdeoPresetDef>
+  <WorldTechLevel.Settings.DefListing.MemeDef>меми ідеологій</WorldTechLevel.Settings.DefListing.MemeDef>
+  <WorldTechLevel.Settings.DefListing.PreceptDef>приписи ідеологій</WorldTechLevel.Settings.DefListing.PreceptDef>
+  <WorldTechLevel.Settings.DefListing.RitualAttachableOutcomeEffectDef>нагороди ритуалів</WorldTechLevel.Settings.DefListing.RitualAttachableOutcomeEffectDef>
+  <WorldTechLevel.Settings.DefListing.IncidentDef>події</WorldTechLevel.Settings.DefListing.IncidentDef>
+  <WorldTechLevel.Settings.DefListing.QuestScriptDef>завдання</WorldTechLevel.Settings.DefListing.QuestScriptDef>
+  <WorldTechLevel.Settings.DefListing.SitePartDef>частини місць завдань</WorldTechLevel.Settings.DefListing.SitePartDef>
+  <WorldTechLevel.Settings.DefListing.ComplexThreatDef>загрози комплексів</WorldTechLevel.Settings.DefListing.ComplexThreatDef>
+  <WorldTechLevel.Settings.DefListing.GenStepDef>створення мапи</WorldTechLevel.Settings.DefListing.GenStepDef>
+  <WorldTechLevel.Settings.DefListing.RuleDef>створення споруд</WorldTechLevel.Settings.DefListing.RuleDef>
+  <WorldTechLevel.Settings.DefListing.WorldGenStepDef>створення світу</WorldTechLevel.Settings.DefListing.WorldGenStepDef>
+  <WorldTechLevel.Settings.DefListing.TraitDef>риси</WorldTechLevel.Settings.DefListing.TraitDef>
+  <WorldTechLevel.Settings.DefListing.PawnKindDef>істоти</WorldTechLevel.Settings.DefListing.PawnKindDef>
+  <WorldTechLevel.Settings.DefListing.BackstoryDef>передісторії</WorldTechLevel.Settings.DefListing.BackstoryDef>
+  <WorldTechLevel.Settings.DefListing.XenotypeDef>ксенотипи</WorldTechLevel.Settings.DefListing.XenotypeDef>
+  <WorldTechLevel.Settings.DefListing.FactionDef>фракції</WorldTechLevel.Settings.DefListing.FactionDef>
+  <WorldTechLevel.Settings.DefListing.RaidStrategyDef>стратегії рейдів</WorldTechLevel.Settings.DefListing.RaidStrategyDef>
+  <WorldTechLevel.Settings.DefListing.TileMutatorDef>особливості мапи</WorldTechLevel.Settings.DefListing.TileMutatorDef>
+  <WorldTechLevel.Settings.DefListing.ShowAll>Показати всі</WorldTechLevel.Settings.DefListing.ShowAll>
+  <WorldTechLevel.Settings.DefListing.ShowOnlyNonDefault>Показати лише змінені користувачем</WorldTechLevel.Settings.DefListing.ShowOnlyNonDefault>
+  <WorldTechLevel.Settings.DefListing.SortByName>Сортувати за назвою</WorldTechLevel.Settings.DefListing.SortByName>
+  <WorldTechLevel.Settings.DefListing.SortByTechLevel>Сортувати за технологічним рівнем</WorldTechLevel.Settings.DefListing.SortByTechLevel>
+  <WorldTechLevel.Settings.DefListing.AnyContentSource>(будь-яке джерело)</WorldTechLevel.Settings.DefListing.AnyContentSource>
+  <WorldTechLevel.Settings.DefListing.SetAllInList>Задати всім у списку: {0}</WorldTechLevel.Settings.DefListing.SetAllInList>
+  <WorldTechLevel.Settings.DefListing.ResetAllInList>Скинути всі у списку</WorldTechLevel.Settings.DefListing.ResetAllInList>
+  <WorldTechLevel.Settings.DefListing.ConfirmSetAllInList>Справді змінити технологічний рівень усього в списку?</WorldTechLevel.Settings.DefListing.ConfirmSetAllInList>
+  <WorldTechLevel.Settings.DefListing.ConfirmResetAllInList>Справді скинути все в списку до стандартного?</WorldTechLevel.Settings.DefListing.ConfirmResetAllInList>
+  <WorldTechLevel.Settings.TechLevelOption.Undefined>Дозволити на будь-якому рівні</WorldTechLevel.Settings.TechLevelOption.Undefined>
+  <WorldTechLevel.Settings.TechLevelOption.Neolithic>Дозволити від неоліту</WorldTechLevel.Settings.TechLevelOption.Neolithic>
+  <WorldTechLevel.Settings.TechLevelOption.Medieval>Дозволити від середньовіччя</WorldTechLevel.Settings.TechLevelOption.Medieval>
+  <WorldTechLevel.Settings.TechLevelOption.Industrial>Дозволити від індустріального рівня</WorldTechLevel.Settings.TechLevelOption.Industrial>
+  <WorldTechLevel.Settings.TechLevelOption.Spacer>Дозволити від космічного рівня</WorldTechLevel.Settings.TechLevelOption.Spacer>
+  <WorldTechLevel.Settings.TechLevelOption.Ultra>Дозволити від рівня ультра</WorldTechLevel.Settings.TechLevelOption.Ultra>
+  <WorldTechLevel.Settings.TechLevelOption.Archotech>Дозволити на рівні архотеху</WorldTechLevel.Settings.TechLevelOption.Archotech>
+  <WorldTechLevel.Settings.TechLevelOption.Reset>Скинути</WorldTechLevel.Settings.TechLevelOption.Reset>
+  <WorldTechLevel.Settings.AlwaysAllowOffworld>Дозволити здобутим у космосі технологіям перевищувати рівень світу</WorldTechLevel.Settings.AlwaysAllowOffworld>
+  <WorldTechLevel.Settings.AlwaysDefaultToUnrestricted>Завжди ставити повзунок на «Без обмежень» незалежно від сценарію</WorldTechLevel.Settings.AlwaysDefaultToUnrestricted>
+  <WorldTechLevel.Settings.FactionsExcluded>Фракції поза фільтрами (обрано: {0})</WorldTechLevel.Settings.FactionsExcluded>
+  <WorldTechLevel.Settings.FactionsExcluded.Select>Обрати</WorldTechLevel.Settings.FactionsExcluded.Select>
+  <WorldTechLevel.Settings.DevQuickTestWorldTechLevel>Технологічний рівень для швидкого тесту розробника</WorldTechLevel.Settings.DevQuickTestWorldTechLevel>
+  <WorldTechLevel.Settings.RimWorldTogether_WorldTechLevel>RimWorld Together: технологічний рівень світів, створених на сервері</WorldTechLevel.Settings.RimWorldTogether_WorldTechLevel>
+  <WorldTechLevel.Settings.RimWorldTogether_LockInGame>RimWorld Together: ховати кнопку технологічного рівня під час з'єднання (у режимі розробника доступна)</WorldTechLevel.Settings.RimWorldTogether_LockInGame>
+  <WorldTechLevel.ScenarioWarning>Увага: фракція гравця в сценарії «{0}» перевищує обраний технологічний рівень світу. Тобто ваше спорядження й знання будуть розвиненіші, ніж у решти світу.\n\nВи певні?\n\nСценарій: {1}\nСвіт: {2}\n\nПочаткові дослідження сценарію:\n\n{3}</WorldTechLevel.ScenarioWarning>
+  <WorldTechLevel.AddFactions.Message>На цьому технологічному рівні доступні нові фракції. Оберіть, які додати:</WorldTechLevel.AddFactions.Message>
+  <WorldTechLevel.AddFactions.Success>Додано нових фракцій: {0}.</WorldTechLevel.AddFactions.Success>
+  <WorldTechLevel.AddFactions.Error>Не вдалося додати фракцію: {0}</WorldTechLevel.AddFactions.Error>
+</LanguageData>
